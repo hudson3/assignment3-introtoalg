@@ -18,7 +18,6 @@ return coins
 2a:
 greedy choice property
 let the largest denomination <= N be 2^i
-2i
 
 suppose for contradiction that there exists an optimal solution that doesn't use a coin of denomination 2^i
 
